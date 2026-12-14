@@ -8109,13 +8109,13 @@
         "parkeringstilbyderId": 2422,
         "parkeringstilbyderNavn": "SANDNES KOMMUNE",
         "parkeringstilbyderOrganisasjonsnummer": "964965137",
-        "breddegrad": 58.851782,
-        "lengdegrad": 5.734782,
+        "breddegrad": 58.851755,
+        "lengdegrad": 5.734875,
         "deaktivert": null,
         "aktivVersjon": {
             "navn": "Flintergata HC-plasser",
             "referanse": null,
-            "adresse": "Flintergata",
+            "adresse": "Flintergata 5",
             "postnummer": "4307",
             "poststed": "SANDNES",
             "antallAvgiftsbelagtePlasser": 0,
@@ -8123,10 +8123,10 @@
             "antallLadeplasser": 0,
             "merknadLadeplasser": null,
             "antallForflytningshemmede": 2,
-            "vurderingForflytningshemmede": "Parkering for biler med HC-bevis til Sandnes Sentrum ",
-            "aktiveringstidspunkt": "2024-05-02T12:57:41Z",
-            "sistEndret": "2024-05-02T12:57:41Z",
-            "skiltplanId": 132150,
+            "vurderingForflytningshemmede": "Parkering for biler med HC-bevis til Sandnes Sentrum max 4 timer",
+            "aktiveringstidspunkt": "2026-12-05T12:04:43Z",
+            "sistEndret": "2026-12-05T12:04:43Z",
+            "skiltplanId": 260802,
             "links": [
                 {
                     "rel": "self",
@@ -8134,17 +8134,50 @@
                 },
                 {
                     "rel": "skiltplan",
-                    "href": "https://parkreg-open.atlas.vegvesen.no/ws/no/vegvesen/veg/parkeringsomraade/parkeringsregisteret/v1/parkeringsomraade/83586/versjon/1/skiltplan/132150/skiltplan"
+                    "href": "https://parkreg-open.atlas.vegvesen.no/ws/no/vegvesen/veg/parkeringsomraade/parkeringsregisteret/v1/parkeringsomraade/83586/versjon/2/skiltplan/260802/skiltplan"
                 }
             ],
-            "versjonsnummer": 1,
+            "versjonsnummer": 2,
             "sluttidspunkt": null,
             "opplastetVurderingId": 0,
             "typeParkeringsomrade": "LANGS_KJOREBANE",
             "innfartsparkering": "NEI",
             "handhever": null
         },
-        "historiskeVersjoner": []
+        "historiskeVersjoner": [
+            {
+                "navn": "Flintergata HC-plasser",
+                "referanse": null,
+                "adresse": "Flintergata",
+                "postnummer": "4307",
+                "poststed": "SANDNES",
+                "antallAvgiftsbelagtePlasser": 0,
+                "antallAvgiftsfriePlasser": 2,
+                "antallLadeplasser": 0,
+                "merknadLadeplasser": null,
+                "antallForflytningshemmede": 2,
+                "vurderingForflytningshemmede": "Parkering for biler med HC-bevis til Sandnes Sentrum ",
+                "aktiveringstidspunkt": "2024-05-02T12:57:41Z",
+                "sistEndret": "2024-05-02T12:57:41Z",
+                "skiltplanId": 132150,
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://parkreg-open.atlas.vegvesen.no/ws/no/vegvesen/veg/parkeringsomraade/parkeringsregisteret/v1/parkeringsomraade/83586"
+                    },
+                    {
+                        "rel": "skiltplan",
+                        "href": "https://parkreg-open.atlas.vegvesen.no/ws/no/vegvesen/veg/parkeringsomraade/parkeringsregisteret/v1/parkeringsomraade/83586/versjon/1/skiltplan/132150/skiltplan"
+                    }
+                ],
+                "versjonsnummer": 1,
+                "sluttidspunkt": "2026-12-05T12:04:43Z",
+                "opplastetVurderingId": 0,
+                "typeParkeringsomrade": "LANGS_KJOREBANE",
+                "innfartsparkering": "NEI",
+                "handhever": null
+            }
+        ]
     },
     {
         "id": 72331,
